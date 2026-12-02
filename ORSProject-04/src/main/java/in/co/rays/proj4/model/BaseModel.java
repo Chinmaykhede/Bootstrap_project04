@@ -137,6 +137,7 @@ public abstract class BaseModel<T extends BaseBean> {
 		} catch (SQLException e) {
 			log.error("Error while deleting record with ID: " + id, e);
 			JDBCDataSource.trnRollBack(conn);
+			throw new ApplicationException("excpetion in delete");
 
 		} finally {
 			log.debug("Closing connection after delete operation");
@@ -177,7 +178,9 @@ public abstract class BaseModel<T extends BaseBean> {
 			}
 
 		} catch (Exception e) {
+			e.printStackTrace();
 			log.error("Error while finding record by ID: " + id, e);
+			throw new ApplicationException("excpetion in findByPk");
 
 		} finally {
 			log.debug("Closing connection after findByPk operation");
@@ -234,7 +237,9 @@ public abstract class BaseModel<T extends BaseBean> {
 			}
 
 		} catch (Exception e) {
+			e.printStackTrace();
 			log.error("Error while searching records", e);
+			throw new ApplicationException("excpetion in search");
 
 		} finally {
 			log.debug("Closing connection after search operation");
@@ -281,8 +286,10 @@ public abstract class BaseModel<T extends BaseBean> {
 			}
 
 		} catch (Exception e) {
+			e.printStackTrace();
 			log.error("Error while finding record using unique column: " + column, e);
-
+			throw new ApplicationException("excpetion in findByUniqueColumn");
+			
 		} finally {
 			log.debug("Closing connection after findByUniqueColumn operation");
 			JDBCDataSource.closeConnection(conn);

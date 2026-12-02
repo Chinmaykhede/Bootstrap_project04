@@ -1,11 +1,13 @@
 package in.co.rays.proj4.controller;
 
 import java.io.IOException;
+import java.util.ArrayList;
 
 import org.apache.log4j.Logger;
 
 import in.co.rays.proj4.bean.BaseBean;
 import in.co.rays.proj4.bean.UserBean;
+import in.co.rays.proj4.exception.ApplicationException;
 import in.co.rays.proj4.exception.DuplicateRecordException;
 import in.co.rays.proj4.model.BaseModel;
 import in.co.rays.proj4.util.DataUtility;
@@ -292,7 +294,7 @@ public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends H
             throws ServletException, IOException {
 
         log.debug("BaseCtl service method started");
-
+     try {
         getMessageSource(request);
 
         System.out.println("service method");
@@ -314,6 +316,11 @@ public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends H
         log.debug("Passing request to parent service method");
         super.service(request, response);
 
+     }catch(ApplicationException e) {
+    	 setDefaultField(request);
+    	 ServletUtility.setErrorMessage("database service is down", request);
+    	 ServletUtility.forward(getView(), request, response);
+     }
         log.debug("BaseCtl service method completed");
     }
 
@@ -355,4 +362,12 @@ public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends H
 
         return messageSource;
     }
+    
+    public void setDefaultField(HttpServletRequest request) {
+		ServletUtility.setPageNo(1, request);
+		ServletUtility.setPageSize(5, request);
+		ServletUtility.setList(new ArrayList<BaseBean>(), request);
+		request.setAttribute("nextList", new ArrayList<BaseBean>());
+		request.setAttribute("roleList", new ArrayList<BaseBean>());
+	}
 }
