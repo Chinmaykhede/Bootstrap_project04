@@ -357,6 +357,20 @@ body {
 							<li><a class="dropdown-item"
 								href="<%=ORSView.RAILWAY_LIST_CTL%>"> <%=ms.get("header.railwayList")%>
 							</a></li>
+							
+							
+							
+							
+							
+							
+							<li><a class="dropdown-item" href="<%=ORSView.LOSTANDFOUND_CTL%>">
+									<%=ms.get("header.addLostAndFound")%>
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.LOSTANDFOUND_LIST_CTL%>"> <%=ms.get("header.lostAndFoundList")%>
+							</a></li>
+							
 						</ul></li>
 
 

@@ -296,5 +296,22 @@ public interface ORSView {
 	public String FACULTY_REPORT_VIEW = "/reports/FacultyListReport.jrxml";
 	
 	
+	
+	
+	
+	public String LOSTANDFOUND_LIST_VIEW = PAGE_FOLDER + "/LostAndFoundListView.jsp";
+
+	/** LostAndFound view page. */
+	public String LOSTANDFOUND_VIEW = PAGE_FOLDER + "/LostAndFoundView.jsp";
+
+	/** LostAndFound controller URL. */
+	public String LOSTANDFOUND_CTL = APP_CONTEXT + "/ctl/LostAndFoundCtl";
+
+	/** LostAndFound list controller URL. */
+	public String LOSTANDFOUND_LIST_CTL = APP_CONTEXT + "/ctl/LostAndFoundListCtl";
+	
+	
+	
+	
 
 }

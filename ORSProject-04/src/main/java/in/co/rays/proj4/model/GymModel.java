@@ -108,7 +108,7 @@ public class GymModel extends BaseModel<GymBean> {
 			log.debug("Preparing update query for gym");
 
 			PreparedStatement pstmt = conn.prepareStatement("update " + getTable()
-					+ " set name = ?, membership_type = ?, joining_date = ? , trainer_name = ? where id = ?");
+					+ " set name = ?, membership_type = ?, joining_date = ? , trainer_name = ?, where id = ?");
 			pstmt.setString(1, bean.getName());
 			pstmt.setString(2, bean.getMembershipType());
 			pstmt.setString(3, bean.getJoiningDate());
