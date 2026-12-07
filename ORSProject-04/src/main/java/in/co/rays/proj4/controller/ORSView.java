@@ -299,6 +299,9 @@ public interface ORSView {
 	
 	
 	
+	
+	
+	
 	public String LOSTANDFOUND_LIST_VIEW = PAGE_FOLDER + "/LostAndFoundListView.jsp";
 
 	/** LostAndFound view page. */
@@ -309,6 +312,21 @@ public interface ORSView {
 
 	/** LostAndFound list controller URL. */
 	public String LOSTANDFOUND_LIST_CTL = APP_CONTEXT + "/ctl/LostAndFoundListCtl";
+	
+	
+	
+	public String PETADOPTION_LIST_VIEW = PAGE_FOLDER + "/PetAdoptionListView.jsp";
+	
+	/** PetAdoption view page. */
+	public String PETADOPTION_VIEW = PAGE_FOLDER + "/PetAdoptionView.jsp";
+	
+	/** PetAdoption controller URL. */
+	public String PETADOPTION_CTL = APP_CONTEXT + "/ctl/PetAdoptionCtl";
+	
+	/** PetAdoption list controller URL. */
+	public String PETADOPTION_LIST_CTL = APP_CONTEXT + "/ctl/PetAdoptionListCtl";
+	
+	
 	
 	
 	

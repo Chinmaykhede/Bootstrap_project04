@@ -371,6 +371,15 @@ body {
 								href="<%=ORSView.LOSTANDFOUND_LIST_CTL%>"> <%=ms.get("header.lostAndFoundList")%>
 							</a></li>
 							
+							
+							<li><a class="dropdown-item" href="<%=ORSView.PETADOPTION_CTL%>">
+									 <%=ms.get("header.addPetAdoption")%> 
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.PETADOPTION_LIST_CTL%>"> <%=ms.get("header.petAdoptionList")%> 
+							</a></li>
+							
 						</ul></li>
 
 
