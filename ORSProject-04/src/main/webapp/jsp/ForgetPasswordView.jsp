@@ -10,8 +10,7 @@
 <style>
 /* Custom linear gradient starting with Blue (bg-primary), passing through White, ending in Light Blue (bg-info) */
 .custom-gradient-header {
-	background: linear-gradient(135deg, #0d6efd 0%, #ffffff 50%, #0dcaf0 100%)
-		!important;
+	background: linear-gradient(135deg, #0D9488 0%, #FFFFFF 50%, #CCFBF1 100%) !important;
 }
 /* Ensures smooth cursor pass-through for absolute-positioned icon overlays */
 .pointer-events-none {
@@ -116,8 +115,8 @@
 											<i class="bi bi-send-fill position-absolute top-50 translate-middle-y start-0 ps-4 pointer-events-none z-3 text-white fs-5"></i>
 											<input type="submit" name="operation"
 												value="<%=ForgetPasswordCtl.OP_SAVE%>"
-												class="btn btn-primary w-100 rounded-3 fw-bold shadow py-1 text-uppercase tracking-wide fs-6"
-												style="padding-left: 2.7rem; padding-right: 2.5rem;">
+												class="btn  w-100 rounded-3 fw-bold shadow text-white py-1 text-uppercase tracking-wide fs-6"
+												style="padding-left: 2.7rem; padding-right: 2.5rem; background-color: #0D9488">
 										</div>
 									</div>
 								</td>

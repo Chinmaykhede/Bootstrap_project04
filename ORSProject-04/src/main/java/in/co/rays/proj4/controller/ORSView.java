@@ -328,6 +328,16 @@ public interface ORSView {
 	
 	
 	
+   public String PLANTCARE_LIST_VIEW = PAGE_FOLDER + "/PlantCareListView.jsp";
+	
+	/** PlantCare view page. */
+	public String PLANTCARE_VIEW = PAGE_FOLDER + "/PlantCareView.jsp";
+	
+	/** PlantCare controller URL. */
+	public String PLANTCARE_CTL = APP_CONTEXT + "/ctl/PlantCareCtl";
+	
+	/** PlantCare list controller URL. */
+	public String PLANTCARE_LIST_CTL = APP_CONTEXT + "/ctl/PlantCareListCtl";
 	
 	
 	

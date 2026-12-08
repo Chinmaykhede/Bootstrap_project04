@@ -138,9 +138,9 @@ public class ATMBean extends BaseBean {
 
 			setLocation(rs.getString("location"));
 
-			setBankName(rs.getString("bank_name"));
+			setBankName(rs.getString("bankName"));
 
-			setCashAvailable(rs.getDouble("cash_available"));
+			setCashAvailable(rs.getDouble("cashAvailable"));
 
 			setStatus(rs.getString("status"));
 

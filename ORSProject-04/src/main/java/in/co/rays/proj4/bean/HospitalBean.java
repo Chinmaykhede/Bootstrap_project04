@@ -130,7 +130,7 @@ public class HospitalBean extends BaseBean {
 
 			setAge(rs.getInt("age"));
 
-			setBloodGroup(rs.getString("blood_group"));
+			setBloodGroup(rs.getString("bloodGroup"));
 
 			setDisease(rs.getString("disease"));
 

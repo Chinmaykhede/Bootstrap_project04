@@ -111,7 +111,7 @@ public class ATMModel extends BaseModel<ATMBean> {
 			conn.setAutoCommit(false);
 
 			PreparedStatement pstmt = conn.prepareStatement("Update " + getTable()
-					+ " set location=? ,bank_name=? ,cash_available=? ,status=? ,created_by=? ,modified_by=? ,created_datetime=? ,modified_datetime=? where id=?");
+					+ " set location=? ,bankName=? ,cashAvailable=? ,status=? ,created_by=? ,modified_by=? ,created_datetime=? ,modified_datetime=? where id=?");
 			pstmt.setString(1, bean.getLocation());
 			pstmt.setString(2, bean.getBankName());
 			pstmt.setDouble(3, bean.getCashAvailable());
@@ -160,13 +160,13 @@ public class ATMModel extends BaseModel<ATMBean> {
 				sql.append(" and location like '" + bean.getLocation() + "%'");
 			}
 			if (bean.getBankName() != null && bean.getBankName().length() > 0) {
-				sql.append(" and bank_name like '" + bean.getBankName() + "%'");
+				sql.append(" and bankName like '" + bean.getBankName() + "%'");
 			}
 			if (bean.getCashAvailable() > 0) {
-				sql.append(" and cash_available = " + bean.getCashAvailable());
+				sql.append(" and cashAvailable = " + bean.getCashAvailable());
 			}
 			if (bean.getStatus() != null && bean.getStatus().length() > 0) {
-				sql.append(" and status like'" + bean.getStatus() + "%'");
+				sql.append(" and status like '" + bean.getStatus() + "%'");
 			}
 			if (bean.getCreatedBy() != null && bean.getCreatedBy().length() > 0) {
 				sql.append(" and created_by like'" + bean.getCreatedBy() + "'");
@@ -197,7 +197,7 @@ public class ATMModel extends BaseModel<ATMBean> {
 
 		log.debug("ATMModel getTable method called");
 
-		return "atm";
+		return "st_atm";
 	}
 
 	/**
@@ -219,16 +219,16 @@ public class ATMModel extends BaseModel<ATMBean> {
 	 * @param bank_name name of the bank to search
 	 * @return ATMBean if a matching record is found, otherwise null
 	 */
-	public ATMBean findByName(String bank_name) {
+	public ATMBean findByName(String bankName) {
 
-		log.debug("ATMModel findByName method started. Bank name: " + bank_name);
+		log.debug("ATMModel findByName method started. Bank name: " + bankName);
 
-		ATMBean bean = findByUniqueColumn("bank_name", bank_name);
+		ATMBean bean = findByUniqueColumn("bankName", bankName);
 
 		if (bean != null) {
-			log.info("ATM record found for bank: " + bank_name);
+			log.info("ATM record found for bank: " + bankName);
 		} else {
-			log.warn("ATM record not found for bank: " + bank_name);
+			log.warn("ATM record not found for bank: " + bankName);
 		}
 
 		log.debug("ATMModel findByName method ended");
