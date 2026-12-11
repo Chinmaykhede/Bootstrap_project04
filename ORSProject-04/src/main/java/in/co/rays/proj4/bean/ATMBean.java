@@ -5,11 +5,11 @@ import java.sql.ResultSet;
 /**
  * ATMBean is a Bean class that stores ATM-related information.
  *
- * It extends BaseBean to inherit common properties such as id,
- * createdBy, modifiedBy, createdDatetime, and modifiedDatetime.
+ * It extends BaseBean to inherit common properties such as id, createdBy,
+ * modifiedBy, createdDatetime, and modifiedDatetime.
  *
- * It contains ATM details such as location, bank name,
- * available cash, and ATM status.
+ * It contains ATM details such as location, bank name, available cash, and ATM
+ * status.
  *
  * @author Chinmay Khede
  */
@@ -126,8 +126,8 @@ public class ATMBean extends BaseBean {
 	}
 
 	/**
-	 * Populates the ATMBean properties using data from ResultSet.
-	 * It also calls the parent class method to set common properties.
+	 * Populates the ATMBean properties using data from ResultSet. It also calls the
+	 * parent class method to set common properties.
 	 *
 	 * @param rs ResultSet containing ATM details
 	 */

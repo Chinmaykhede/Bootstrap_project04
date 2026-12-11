@@ -1,10 +1,9 @@
 package in.co.rays.proj4.controller;
 
 /**
- * ORSView interface contains constants for application context,
- * JSP view paths, controller URLs, and report file paths.
- * These constants are used for navigation between different
- * views and controllers in the ORS application.
+ * ORSView interface contains constants for application context, JSP view paths,
+ * controller URLs, and report file paths. These constants are used for
+ * navigation between different views and controllers in the ORS application.
  *
  * @author Chinmay Khede
  */
@@ -27,7 +26,7 @@ public interface ORSView {
 
 	/** Path of the marksheet list view page. */
 	public String MARKSHEET_LIST_VIEW = PAGE_FOLDER + "/MarksheetListView.jsp";
-	
+
 	/** Path of the online shopping view page. */
 	public String ONLINE_SHOPPING_VIEW = PAGE_FOLDER + "/OnlineShoppingView.jsp";
 
@@ -132,7 +131,7 @@ public interface ORSView {
 
 	/** URL of the marksheet list controller. */
 	public String MARKSHEET_LIST_CTL = APP_CONTEXT + "/ctl/MarksheetListCtl";
-	
+
 	/** URL of the online shopping controller. */
 	public String ONLINE_SHOPPING_CTL = APP_CONTEXT + "/ctl/OnlineShoppingCtl";
 
@@ -297,11 +296,7 @@ public interface ORSView {
 	
 	
 	
-	
-	
-	
-	
-	
+
 	public String LOSTANDFOUND_LIST_VIEW = PAGE_FOLDER + "/LostAndFoundListView.jsp";
 
 	/** LostAndFound view page. */
@@ -314,32 +309,42 @@ public interface ORSView {
 	public String LOSTANDFOUND_LIST_CTL = APP_CONTEXT + "/ctl/LostAndFoundListCtl";
 	
 	
-	
+
 	public String PETADOPTION_LIST_VIEW = PAGE_FOLDER + "/PetAdoptionListView.jsp";
-	
+
 	/** PetAdoption view page. */
 	public String PETADOPTION_VIEW = PAGE_FOLDER + "/PetAdoptionView.jsp";
-	
+
 	/** PetAdoption controller URL. */
 	public String PETADOPTION_CTL = APP_CONTEXT + "/ctl/PetAdoptionCtl";
-	
+
 	/** PetAdoption list controller URL. */
 	public String PETADOPTION_LIST_CTL = APP_CONTEXT + "/ctl/PetAdoptionListCtl";
 	
 	
-	
-   public String PLANTCARE_LIST_VIEW = PAGE_FOLDER + "/PlantCareListView.jsp";
-	
+
+	public String PLANTCARE_LIST_VIEW = PAGE_FOLDER + "/PlantCareListView.jsp";
+
 	/** PlantCare view page. */
 	public String PLANTCARE_VIEW = PAGE_FOLDER + "/PlantCareView.jsp";
-	
+
 	/** PlantCare controller URL. */
 	public String PLANTCARE_CTL = APP_CONTEXT + "/ctl/PlantCareCtl";
-	
+
 	/** PlantCare list controller URL. */
 	public String PLANTCARE_LIST_CTL = APP_CONTEXT + "/ctl/PlantCareListCtl";
 	
 	
-	
+
+	public String FOODWASTE_LIST_VIEW = PAGE_FOLDER + "/FoodWasteListView.jsp";
+
+	/** FoodWaste view page. */
+	public String FOODWASTE_VIEW = PAGE_FOLDER + "/FoodWasteView.jsp";
+
+	/** FoodWaste controller URL. */
+	public String FOODWASTE_CTL = APP_CONTEXT + "/ctl/FoodWasteCtl";
+
+	/** FoodWaste list controller URL. */
+	public String FOODWASTE_LIST_CTL = APP_CONTEXT + "/ctl/FoodWasteListCtl";
 
 }

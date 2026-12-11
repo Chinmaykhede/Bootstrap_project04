@@ -59,6 +59,9 @@
 					<td style="color: red"><%=ServletUtility.getErrorMessage("contactNumber", request)%></td>
 				</tr>
 				<tr>
+				<td><input type="hidden" name="id" value="<%=bean.getId() %>"></td>
+				</tr>
+				<tr>
 					<th></th>
 					<td><input type="submit" name="operation"
 						value=<%=LostAndFoundCtl.OP_SAVE%>></td>

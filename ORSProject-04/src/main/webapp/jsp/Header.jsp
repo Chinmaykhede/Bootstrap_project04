@@ -389,6 +389,14 @@ body {
 								href="<%=ORSView.PLANTCARE_LIST_CTL%>"> <%=ms.get("header.plantCareList")%> 
 							</a></li>
 							
+							<li><a class="dropdown-item" href="<%=ORSView.FOODWASTE_CTL%>">
+									 <%=ms.get("header.addFoodWaste")%> 
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.FOODWASTE_LIST_CTL%>"> <%=ms.get("header.foodWasteList")%> 
+							</a></li>
+							
 						</ul></li>
 
 

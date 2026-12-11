@@ -38,8 +38,8 @@
 						name="operation" value="<%=LostAndFoundCtl.OP_SEARCH%>"></td>
 				</tr> --%>
 			</table>
-			<table border="10px" width="100%">
-				<tr style="background: skyblue">
+			<table border="5px" width="100%">
+				<tr style="background: skyblue ;text-align: center">
 					<th><input type="checkbox"
 						onclick="document.querySelectorAll('input[name=ids]').forEach(c=>c.checked=this.checked)">Select
 						All</th>
